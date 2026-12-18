@@ -17,3 +17,6 @@ PCR, restriction enzymes, gel electrophoresis, CRISPR, plasmids, DNA ligase, tra
 
 ## Status
 Version 1 (terminal quiz). Next: a web app version with Streamlit.
+
+## Live app
+Try it here: https://bioteins-db9btjhfcghvfhsvybg78a.streamlit.app/ 
